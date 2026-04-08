@@ -1,0 +1,1 @@
+Os scripts estão implementados em Python e convertem arquivos CSV para Parquet. No site, o consumo desses dados é feito por meio do DuckDB. Isso escala e aumenta a performance da consulta desses dados.
