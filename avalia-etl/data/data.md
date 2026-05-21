@@ -120,9 +120,9 @@ Atividades academicas:
 ## 8. Sanitizacao previa dos CSVs (script separado do ETL)
 
 - Antes de rodar o ETL, execute o script de sanitizacao para padronizar os arquivos brutos.
-- Script: `avalia-etl/sanitize_csvs.py`
+- Script: `avalia-etl/scripts/sanitize_csvs.py`
 - Execucao (na raiz `avalia-etl`):
-- `python sanitize_csvs.py`
+- `python scripts/sanitize_csvs.py`
 - O script:
 - remove colunas nao usadas (secao 5)
 - normaliza cabecalhos e textos internos (trim, uppercase, sem acento, tratamento de nulos textuais)

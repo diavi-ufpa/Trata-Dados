@@ -12,9 +12,11 @@ from typing import Any
 import pandas as pd
 from psycopg2.extras import execute_values
 
-ROOT_DIR = Path(__file__).resolve().parent
-if str(ROOT_DIR) not in sys.path:
-    sys.path.append(str(ROOT_DIR))
+SCRIPT_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = SCRIPT_DIR.parent
+for path in (SCRIPT_DIR, PROJECT_ROOT):
+    if str(path) not in sys.path:
+        sys.path.append(str(path))
 
 from sanitize_csvs import iter_raw_csv_files, sanitize_file
 from src.db.connection import get_connection

@@ -4,7 +4,7 @@ Este diretorio contem o script de carga do Avalia para o banco relacional (`sche
 
 ## Script principal
 
-- Arquivo: `etl_load_db.py`
+- Arquivo: `scripts/etl_load_db.py`
 - O script executa, nesta ordem:
 1. Sanitiza todos os CSVs brutos em `data/` (gerando `*_SNTZD.csv` no mesmo diretorio).
 2. Descobre os semestres sanitizados e organiza os pares `DISC`/`DOC`.
@@ -31,24 +31,24 @@ pip install -r requirements.txt
 Na pasta `avalia-etl`:
 
 ```bash
-python etl_load_db.py
+python scripts/etl_load_db.py
 ```
 
 ## Opcoes uteis
 
 - Processar apenas um semestre:
 ```bash
-python etl_load_db.py --semester 2024-2
+python scripts/etl_load_db.py --semester 2024-2
 ```
 
 - Forcar regeneracao dos arquivos sanitizados:
 ```bash
-python etl_load_db.py --overwrite-sanitized
+python scripts/etl_load_db.py --overwrite-sanitized
 ```
 
 - Definir outro diretorio de dados:
 ```bash
-python etl_load_db.py --data-dir data
+python scripts/etl_load_db.py --data-dir data
 ```
 
 ## Regras de carga aplicadas
