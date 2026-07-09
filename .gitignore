@@ -7,3 +7,7 @@ __pycache__/
 venv/
 .env
 .env.*
+
+# Local microdados inputs and generated outputs
+microdados/data/**/*.csv
+microdados/data/**/*.txt

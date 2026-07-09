@@ -1,0 +1,6 @@
+data/*.txt
+data/*.csv
+data/questions_subjects/*.csv
+__pycache__/
+*.pyc
+.env
